@@ -1,0 +1,6 @@
+{
+  "name": "Tapri Rush: Chai & Samosa",
+  "description": "Run a bustling golden-hour Indian chai and samosa stall inspired by classic roadside tapri culture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
